@@ -1,0 +1,85 @@
+.BOX1 {
+  color: rgb(239, 239, 244);
+  font-size: 30px;
+  font-family: "Times New Roman", Times, serif;
+
+  border: 2px solid black;
+  box-sizing: border-box;
+  margin: 20px;
+  display: inline-block;
+  vertical-align: MIDDLE;
+  width: 400px;
+  height: 550px;
+  padding-left: 20px;
+  border-radius: 25px;
+  background: #2c3e50; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #4ca1af,
+    #2c3e50
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #4ca1af,
+    #2c3e50
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+#header {
+  text-align: center;
+  color: red;
+  background-color: yellow;
+  border: 2px solid white;
+  border-radius: 25px;
+}
+body {
+  background: #1c92d2; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #f2fcfe,
+    #1c92d2
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #f2fcfe,
+    #1c92d2
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.BOX {
+  color: rgb(239, 239, 244);
+  font-size: 30px;
+  font-family: "Times New Roman", Times, serif;
+
+  border: 2px solid black;
+  box-sizing: border-box;
+  margin: 20px;
+  display: inline-block;
+  vertical-align: MIDDLE;
+  width: 400px;
+  height: 300px;
+  padding-left: 20px;
+  border-radius: 25px;
+  background: #2c3e50; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #4ca1af,
+    #2c3e50
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #4ca1af,
+    #2c3e50
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.BOX2 {
+  margin-left: 270px;
+}
+.BOX3 {
+  margin-left: 60px;
+}
+footer {
+  text-align: center;
+  color: white;
+  background-color: black;
+  border: 2px solid white;
+  width: 100%;
+}
